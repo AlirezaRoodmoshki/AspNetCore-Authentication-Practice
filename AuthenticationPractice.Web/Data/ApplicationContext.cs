@@ -3,11 +3,5 @@ using Microsoft.EntityFrameworkCore;
 
 namespace AuthenticationPractice.Web.Data
 {
-    public class ApplicationContext : IdentityDbContext<ApplicationUser>
-    {
-        public ApplicationContext(DbContextOptions options) : base(options)
-        {
-            
-        }
-    }
+    public class ApplicationContext(DbContextOptions options) : IdentityDbContext<ApplicationUser>(options);
 }

@@ -1,0 +1,166 @@
+﻿.ap-auth-eyebrow {
+    display: inline-flex;
+    align-items: center;
+    gap: .4rem;
+    font-family: var(--font-mono);
+    font-size: .72rem;
+    letter-spacing: .1em;
+    text-transform: uppercase;
+    color: var(--accent-indigo);
+    margin-bottom: .5rem;
+}
+
+.ap-auth-eyebrow .ap-dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: var(--accent-cyan);
+}
+
+.ap-auth h1 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.9rem;
+    letter-spacing: -.01em;
+    margin-bottom: .25rem;
+}
+
+.ap-auth-sub {
+    color: var(--muted);
+    font-size: .95rem;
+    margin-bottom: 1.75rem;
+}
+
+.ap-panel {
+    height: 100%;
+    border-radius: 14px;
+    padding: 1.75rem;
+}
+
+.ap-panel-primary {
+    background: var(--card);
+    border: 1px solid var(--border-soft);
+}
+
+.ap-panel-muted {
+    background: var(--paper);
+    border: 1px solid var(--border-soft);
+}
+
+.ap-panel h2,
+.ap-panel h3 {
+    font-family: var(--font-display);
+    font-weight: 600;
+    font-size: 1.1rem;
+    letter-spacing: -.005em;
+    margin-bottom: 1rem;
+}
+
+.ap-panel hr {
+    display: none;
+}
+
+.ap-auth .form-floating > .form-control {
+    border-radius: 10px;
+    border-color: var(--border-soft);
+}
+
+.ap-auth .form-floating > .form-control:focus {
+    border-color: var(--accent-cyan);
+    box-shadow: 0 0 0 .2rem rgba(34, 211, 238, .18);
+}
+
+.ap-auth .checkbox label {
+    display: flex;
+    align-items: center;
+    gap: .5rem;
+    font-size: .9rem;
+    color: var(--text);
+    cursor: pointer;
+}
+
+.ap-auth .checkbox .form-check-input {
+    margin: 0;
+    cursor: pointer;
+}
+
+.ap-auth .form-check-input:checked {
+    background-color: var(--accent-indigo);
+    border-color: var(--accent-indigo);
+}
+
+.ap-auth-submit {
+    background: linear-gradient(135deg, var(--accent-cyan), var(--accent-indigo));
+    border: none;
+    font-weight: 600;
+    letter-spacing: .01em;
+    transition: filter .18s ease, transform .18s ease;
+}
+
+.ap-auth-submit:hover,
+.ap-auth-submit:focus-visible {
+    filter: brightness(1.08);
+    transform: translateY(-1px);
+}
+
+.ap-auth-links {
+    margin-top: 1.25rem;
+    display: flex;
+    flex-direction: column;
+    gap: .55rem;
+}
+
+.ap-auth-links a {
+    font-size: .9rem;
+    color: var(--text);
+    text-decoration: none;
+    display: inline-flex;
+    align-items: center;
+    gap: .35rem;
+    border-bottom: 1px solid transparent;
+    transition: border-color .18s ease, color .18s ease;
+    width: fit-content;
+}
+
+.ap-auth-links a::before {
+    content: "\2192";
+    color: var(--accent-indigo);
+    font-weight: 600;
+}
+
+.ap-auth-links a:hover,
+.ap-auth-links a:focus-visible {
+    color: var(--accent-indigo);
+    border-color: var(--accent-indigo);
+}
+
+.ap-external-empty {
+    font-size: .88rem;
+    color: var(--muted);
+    background: #fff;
+    border: 1px dashed var(--border-soft);
+    border-radius: 10px;
+    padding: 1rem 1.1rem;
+}
+
+.ap-external-empty a {
+    color: var(--accent-indigo);
+}
+
+.ap-provider-btn {
+    width: 100%;
+    border: 1px solid var(--border-soft) !important;
+    background: #fff !important;
+    color: var(--text) !important;
+    font-weight: 500;
+    border-radius: 10px;
+    padding: .6rem 1rem;
+    margin-bottom: .6rem;
+    transition: border-color .18s ease, box-shadow .18s ease;
+}
+
+.ap-provider-btn:hover,
+.ap-provider-btn:focus-visible {
+    border-color: var(--accent-cyan) !important;
+    box-shadow: 0 0 0 .15rem rgba(34, 211, 238, .15);
+}
